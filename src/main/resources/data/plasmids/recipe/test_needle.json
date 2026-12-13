@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "G",
+    "F"
+  ],
+  "key": {
+    "S": "plasmids:eve_shard",
+    "G": "minecraft:glass",
+    "F": "minecraft:flint"
+  },
+  "result": {
+    "id": "plasmids:test_needle",
+    "count": 8
+  }
+}

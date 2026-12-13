@@ -1,6 +1,6 @@
 {
-  "parent": "item/handheld",
+  "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "plasmids:items/wrench"
+    "layer0": "plasmids:item/wrench"
   }
 }

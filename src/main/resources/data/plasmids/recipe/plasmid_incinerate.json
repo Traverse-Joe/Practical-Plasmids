@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FCF",
+    "EPE",
+    "FCF"
+  ],
+  "key": {
+    "F": "minecraft:flint_and_steel",
+    "C": "minecraft:fire_charge",
+    "E": "plasmids:eve_shard",
+    "P": "plasmids:plasmid_core"
+  },
+  "result": {
+    "id": "plasmids:plasmid_incinerate"
+  }
+}

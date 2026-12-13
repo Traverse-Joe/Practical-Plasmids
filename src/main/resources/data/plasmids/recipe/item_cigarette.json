@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "plasmids:eve_solution",
+    "minecraft:paper",
+    "minecraft:gunpowder",
+    "plasmids:eve_lighter"
+  ],
+  "result": {
+    "id": "plasmids:item_cigarette"
+  }
+}

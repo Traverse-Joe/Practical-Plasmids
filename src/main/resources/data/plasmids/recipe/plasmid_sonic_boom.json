@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EPE",
+    "PCP",
+    "EPE"
+  ],
+  "key": {
+    "E": "plasmids:eve_shard",
+    "P": "minecraft:piston",
+    "C": "plasmids:plasmid_core"
+  },
+  "result": {
+    "id": "plasmids:plasmid_sonic_boom"
+  }
+}

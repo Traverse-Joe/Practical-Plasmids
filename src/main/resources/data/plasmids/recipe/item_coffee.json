@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:cocoa_beans",
+    "minecraft:sugar",
+    "plasmids:eve_solution"
+  ],
+  "result": {
+    "id": "plasmids:item_coffee"
+  }
+}

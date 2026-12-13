@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:rotten_flesh",
+    "plasmids:eve_solution",
+    "minecraft:wheat"
+  ],
+  "result": {
+    "id": "plasmids:beer",
+    "count": 8
+  }
+}

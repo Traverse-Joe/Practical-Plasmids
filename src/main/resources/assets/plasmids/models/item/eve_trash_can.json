@@ -1,6 +1,6 @@
 {
-  "parent": "item/generated",
+  "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "plasmids:items/eve_trash_can"
+    "layer0": "plasmids:item/eve_trash_can"
   }
 }

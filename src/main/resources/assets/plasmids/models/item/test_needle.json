@@ -1,6 +1,6 @@
 {
-  "parent": "item/generated",
+  "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "plasmids:items/test_needle"
+    "layer0": "plasmids:item/test_needle"
   }
 }

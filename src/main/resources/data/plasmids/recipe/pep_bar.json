@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:paper",
+    "plasmids:eve_solution"
+  ],
+  "result": {
+    "id": "plasmids:pep_bar",
+    "count": 8
+  }
+}

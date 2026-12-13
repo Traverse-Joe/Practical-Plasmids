@@ -1,6 +1,6 @@
 {
-  "parent": "item/generated",
+  "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "plasmids:items/burnt_food"
+    "layer0": "plasmids:item/burnt_food"
   }
 }

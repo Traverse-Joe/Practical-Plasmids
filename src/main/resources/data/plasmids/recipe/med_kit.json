@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "SGE",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "S": "plasmids:syringe",
+    "G": "minecraft:golden_apple",
+    "E": "plasmids:eve_solution"
+  },
+  "result": {
+    "id": "plasmids:med_kit"
+  }
+}

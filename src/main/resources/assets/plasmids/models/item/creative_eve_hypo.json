@@ -1,6 +1,6 @@
 {
-  "parent": "item/generated",
+  "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "plasmids:items/creative_eve_hypo"
+    "layer0": "plasmids:item/creative_eve_hypo"
   }
 }

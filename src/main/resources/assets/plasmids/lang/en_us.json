@@ -1,0 +1,36 @@
+{
+  "item.plasmids.syringe": "Empty Syringe",
+  "item.plasmids.wrench": "Pipe Wrench",
+  "item.plasmids.creative_eve_hypo": "Creative EVE Hypo",
+  "item.plasmids.eve_reader": "EVE Reader",
+  "item.plasmids.eve_hypo": "EVE Hypo",
+  "item.plasmids.pep_bar": "Pep Bar",
+  "item.plasmids.eve_shard": "EVE Shard",
+  "item.plasmids.med_kit": "First Aid Kit",
+  "item.plasmids.beer": "Beer",
+  "item.plasmids.eve_trash_can": "Eve Trash Can",
+  "item.plasmids.item_coffee": "Coffee",
+  "item.plasmids.item_cigarette": "Pack of Smokes",
+  "item.plasmids.eve_solution": "Raw EVE",
+  "item.plasmids.eve_lighter": "EVE Lighter",
+  "item.plasmids.food_vial": "Protein Hypo",
+  "item.plasmids.burnt_food": "Charred Protein",
+  "item.plasmids.test_needle": "Disposable Needle",
+
+  "item.plasmids.plasmid_core": "ADAM",
+  "item.plasmids.plasmid_incinerate": "Incinerate",
+  "item.plasmids.plasmid_cyclone_trap": "Cyclone Trap",
+  "item.plasmids.plasmid_sonic_boom": "Sonic Boom",
+  "item.plasmids.plasmid_orion_sun": "Orion Sun",
+  "item.plasmids.plasmid_freeze": "Winter Blast",
+
+  "entity.plasmids.freeze": "Winter Blast",
+  "entity.plasmids.cyclone_trap": "Cyclone Trap",
+
+  "itemGroup.plasmids": "Practical Plasmids",
+
+  "message.plasmids.eve_reader": "EVE Stored: ",
+
+  "plasmids.configuration.title": "Practical Plasmids",
+  "plasmids.configuration.options": "Options"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FGF",
+    "ECE",
+    "FPF"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "G": "minecraft:ghast_tear",
+    "E": "plasmids:eve_shard",
+    "P": "minecraft:piston",
+    "C": "plasmids:plasmid_core"
+  },
+  "result": {
+    "id": "plasmids:plasmid_cyclone_trap"
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "parent": "item/generated",
+  "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "plasmids:items/plasmid_core"
+    "layer0": "plasmids:item/plasmid_core"
   }
 }

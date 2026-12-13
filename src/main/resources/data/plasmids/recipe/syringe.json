@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GEG",
+    "GBG",
+    "GFG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "E": "plasmids:eve_shard",
+    "B": "minecraft:blaze_rod",
+    "F": "minecraft:flint"
+  },
+  "result": {
+    "id": "plasmids:syringe"
+  }
+}

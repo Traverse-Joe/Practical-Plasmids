@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "XSX",
+    " X "
+  ],
+  "key": {
+    "X": "plasmids:eve_shard",
+    "S": "plasmids:syringe"
+  },
+  "result": {
+    "id": "plasmids:eve_hypo",
+    "count": 8
+  }
+}

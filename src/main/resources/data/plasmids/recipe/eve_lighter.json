@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "plasmids:eve_shard"
+  ],
+  "result": {
+    "id": "plasmids:eve_lighter"
+  }
+}

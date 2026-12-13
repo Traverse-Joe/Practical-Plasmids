@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS",
+    "BCB",
+    "SPS"
+  ],
+  "key": {
+    "S": "minecraft:snow_block",
+    "P": "minecraft:packed_ice",
+    "B": "minecraft:snowball",
+    "C": "plasmids:plasmid_core"
+  },
+  "result": {
+    "id": "plasmids:plasmid_freeze"
+  }
+}

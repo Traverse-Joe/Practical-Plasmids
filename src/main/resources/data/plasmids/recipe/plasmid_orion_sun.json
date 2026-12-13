@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GTG",
+    "TCT",
+    "GTG"
+  ],
+  "key": {
+    "G": "minecraft:glowstone",
+    "T": "minecraft:torch",
+    "C": "plasmids:plasmid_core"
+  },
+  "result": {
+    "id": "plasmids:plasmid_orion_sun"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "plasmids:burnt_food",
+    "minecraft:potion",
+    "minecraft:sugar",
+    "plasmids:syringe"
+  ],
+  "result": {
+    "id": "plasmids:food_vial",
+    "count": 8
+  }
+}

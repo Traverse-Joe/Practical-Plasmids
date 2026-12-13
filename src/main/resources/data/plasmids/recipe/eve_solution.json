@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EBE",
+    " E "
+  ],
+  "key": {
+    "E": "plasmids:eve_shard",
+    "B": "minecraft:potion"
+  },
+  "result": {
+    "id": "plasmids:eve_solution",
+    "count": 8
+  }
+}

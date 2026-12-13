@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DED",
+    "ENE",
+    "DED"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "E": "plasmids:eve_shard",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "plasmids:plasmid_core"
+  }
+}
